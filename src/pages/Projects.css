@@ -1,0 +1,192 @@
+/* ===================== GLOBAL RESET ===================== */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background: #000;
+}
+
+/* ===================== PAGE BACKGROUND ===================== */
+.projects-container {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.75)),
+    url("https://images.unsplash.com/photo-1606760227091-1e99daedc6a8?auto=format&fit=crop&w=1600&q=80")
+      no-repeat center center / cover;
+  background-attachment: fixed;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===================== NAVBAR ===================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px 60px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 8px;
+  padding: 8px 16px;
+  color: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.25);
+}
+
+.logout {
+  color: #fca5a5;
+  border-color: rgba(255, 100, 100, 0.5);
+}
+
+.logout:hover {
+  background: rgba(255, 0, 0, 0.2);
+}
+
+/* ===================== PAGE CONTENT ===================== */
+.projects-content {
+  flex: 1;
+  padding: 50px 80px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #e0e7ff;
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+/* ===================== PROJECTS GRID ===================== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* ===================== PROJECT CARD ===================== */
+.project-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  padding: 25px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #f9fafb;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 30px rgba(147, 51, 234, 0.4);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.project-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.project-desc {
+  font-size: 14px;
+  color: #d1d5db;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+/* ===================== TECH STACK BADGES ===================== */
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tech-badge {
+  background: rgba(59, 130, 246, 0.15);
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  color: #bfdbfe;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.tech-badge:hover {
+  background: rgba(59, 130, 246, 0.35);
+  color: #ffffff;
+  border-color: rgba(59, 130, 246, 0.6);
+}
+
+/* ===================== VIEW BUTTON ===================== */
+.view-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #3b82f6, #9333ea);
+  border: none;
+  color: #fff;
+  padding: 10px 0;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-size: 200% auto;
+}
+
+.view-btn:hover {
+  background-position: right center;
+  box-shadow: 0 0 15px rgba(147, 51, 234, 0.4);
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+  .projects-content {
+    padding: 30px 20px;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+
+  .navbar {
+    padding: 15px 25px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+}
